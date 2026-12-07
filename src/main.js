@@ -23,3 +23,28 @@ script.onload = () => {
 };
 
 document.head.appendChild(script);
+
+// Carousel
+
+const track = document.getElementById("testimonialTrack");
+const prevButton = document.getElementById("testimonialPrev");
+const nextButton = document.getElementById("testimonialNext");
+
+if (track && prevButton && nextButton) {
+  function scrollReviews(direction) {
+    const card = track.querySelector(".review-card");
+
+    if (!card) return;
+
+    const cardWidth = card.getBoundingClientRect().width;
+    const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+
+    track.scrollBy({
+      left: direction * (cardWidth + gap),
+      behavior: "smooth",
+    });
+  }
+
+  prevButton.addEventListener("click", () => scrollReviews(-1));
+  nextButton.addEventListener("click", () => scrollReviews(1));
+}

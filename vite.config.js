@@ -39,8 +39,8 @@ export default defineConfig({
         // Kruger National Park
         krugernationalpark: path.resolve(__dirname, "kruger-national-park/index.html"),
         knphistory: path.resolve(__dirname, "kruger-national-park/history/index.html"),
-        malariaguide: path.resolve(__dirname, "kruger-national-park/malaria/index.html"),
-        airports: path.resolve(__dirname, "kruger-national-park/airports/index.html"),
+        knpmalaria: path.resolve(__dirname, "kruger-national-park/malaria/index.html"),
+        knpairports: path.resolve(__dirname, "kruger-national-park/airports/index.html"),
         besttimetovisit: path.resolve(__dirname, "kruger-national-park/best-time-to-visit/index.html"),
         // Weather
         weather: path.resolve(__dirname, "kruger-national-park/weather/index.html"),

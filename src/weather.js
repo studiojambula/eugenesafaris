@@ -175,7 +175,7 @@ function skeletonCards(container, count = 7) {
   container.innerHTML = Array.from(
     { length: count },
     () => `
-    <div class="min-w-[140px] snap-start animate-pulse rounded-2xl border border-gray-200 bg-white p-5 shadow-sm">
+    <div class="min-w-35 snap-start animate-pulse rounded-2xl border border-gray-200 bg-white p-5 shadow-sm">
       <div class="mx-auto h-3 w-14 rounded bg-gray-200"></div>
       <div class="mx-auto my-4 h-8 w-8 rounded-full bg-gray-200"></div>
       <div class="mx-auto h-7 w-10 rounded bg-gray-200"></div>
@@ -206,7 +206,7 @@ function renderCards(container, data) {
       <article
         role="listitem"
         aria-label="${name}: ${info.label}, high ${high} degrees, low ${low} degrees"
-        class="min-w-[140px] snap-start rounded-2xl border p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md ${
+        class="min-w-35 snap-start rounded-2xl border p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md ${
           isToday ? `${p.bg} border-transparent ring-2 ${p.ring}` : "border-gray-200 bg-white"
         }">
         <p class="text-center text-sm font-medium ${isToday ? p.text : "text-gray-500"}">${name}</p>
