@@ -368,7 +368,10 @@
       </section>
 
       <!-- QUICK SAFARI SUMMARY CARD -->
-      <section class="relative z-10 mx-auto -mt-24 w-full max-w-5xl px-5" aria-label="Safari package overview">
+      <section
+        class="relative z-10 mx-auto -mt-14 w-full max-w-5xl px-4 sm:-mt-24 sm:px-6"
+        aria-label="Safari package overview"
+      >
         <div class="relative isolate overflow-hidden rounded-lg border border-stone-300/70 bg-[#FFFCFA] shadow-sm">
           <!-- Inset decorative border -->
           <span
@@ -376,73 +379,123 @@
             aria-hidden="true"
           ></span>
 
-          <!-- Card content -->
-          <div class="relative z-10 px-7 py-9 md:px-11 md:py-10">
-            <!-- Main information -->
-            <div class="grid grid-cols-2 gap-y-7 md:grid-cols-4 md:gap-6">
+          <div class="relative z-10 px-4 py-6 sm:px-8 md:px-12 md:py-10">
+            <!-- Key facts: 2x2 grid on mobile, 4 columns with dividers from md up -->
+            <dl class="grid grid-cols-2 text-center md:grid-cols-4">
               <!-- Price -->
-              <div>
-                <p class="mb-2 font-barlow text-xs uppercase tracking-widest text-stone-500">Starting from</p>
-                <p class="font-gelasio text-2xl text-gray-900 md:text-3xl">R17,885</p>
-                <p class="mt-1 text-sm text-stone-500">Per person sharing</p>
+              <div
+                class="flex flex-col items-center border-stone-200 px-3 py-6 max-md:border-b max-md:border-r md:px-4 md:py-1"
+              >
+                <dt class="mb-2 font-barlow text-xs uppercase tracking-widest text-stone-500">Starting from</dt>
+                <dd class="font-gelasio text-2xl leading-tight text-gray-900 md:text-3xl">R25,600</dd>
+                <dd class="mt-1 text-balance text-sm text-stone-500">Per person sharing</dd>
               </div>
 
               <!-- Duration -->
-              <div>
-                <p class="mb-2 font-barlow text-xs uppercase tracking-widest text-stone-500">Duration</p>
-                <p class="font-gelasio text-2xl text-gray-900 md:text-3xl">5–7 days</p>
-                <p class="mt-1 text-sm text-stone-500">Choose your safari length</p>
+              <div
+                class="flex flex-col items-center border-stone-200 px-3 py-6 max-md:border-b md:border-l md:px-4 md:py-1"
+              >
+                <dt class="mb-2 font-barlow text-xs uppercase tracking-widest text-stone-500">Duration</dt>
+                <dd class="font-gelasio text-2xl leading-tight text-gray-900 md:text-3xl">5–7 days</dd>
+                <dd class="mt-1 text-balance text-sm text-stone-500">Choose your safari length</dd>
               </div>
 
               <!-- Accommodation -->
-              <div>
-                <p class="mb-2 font-barlow text-xs uppercase tracking-widest text-stone-500">Accommodation</p>
-                <p class="font-gelasio text-xl text-gray-900 md:text-2xl">Inside Kruger</p>
-                <p class="mt-1 text-sm text-stone-500">SANParks rest camps</p>
+              <div
+                class="flex flex-col items-center border-stone-200 px-3 py-6 max-md:border-r md:border-l md:px-4 md:py-1"
+              >
+                <dt class="mb-2 font-barlow text-xs uppercase tracking-widest text-stone-500">Accommodation</dt>
+                <dd class="font-gelasio text-xl leading-tight text-gray-900 md:text-2xl md:leading-tight">
+                  Inside Kruger
+                </dd>
+                <dd class="mt-1 text-balance text-sm text-stone-500">SANParks rest camps</dd>
               </div>
 
               <!-- Guide -->
-              <div>
-                <p class="mb-2 font-barlow text-xs uppercase tracking-widest text-stone-500">Your guide</p>
-                <p class="font-gelasio text-xl text-gray-900 md:text-2xl">Eugene</p>
-                <p class="mt-1 text-sm text-stone-500">Personally guided safaris</p>
+              <div class="flex flex-col items-center border-stone-200 px-3 py-6 md:border-l md:px-4 md:py-1">
+                <dt class="mb-2 font-barlow text-xs uppercase tracking-widest text-stone-500">Your guide</dt>
+                <dd class="font-gelasio text-xl leading-tight text-gray-900 md:text-2xl md:leading-tight">Eugene</dd>
+                <dd class="mt-1 text-balance text-sm text-stone-500">Personally guided safaris</dd>
               </div>
-            </div>
+            </dl>
 
             <!-- Divider -->
-            <div class="my-7 h-px bg-stone-200"></div>
+            <div class="my-6 h-px bg-stone-200 md:my-8" aria-hidden="true"></div>
 
-            <!-- What's included -->
-            <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
-              <div>
+            <!-- What's included + CTA -->
+            <div
+              class="flex flex-col items-center gap-6 text-center md:flex-row md:justify-between md:gap-8 md:text-left"
+            >
+              <div class="min-w-0">
                 <p class="mb-3 font-barlow text-xs uppercase tracking-widest text-stone-500">Included in your safari</p>
 
-                <div class="flex flex-wrap gap-x-6 gap-y-3 text-sm text-gray-800">
-                  <span class="flex items-center gap-2">
-                    <span class="text-stone-500">✓</span>
+                <ul class="flex flex-wrap justify-center gap-x-6 gap-y-2.5 text-sm text-gray-800 md:justify-start">
+                  <li class="flex items-center gap-2">
+                    <svg
+                      class="size-4 shrink-0 text-emerald-700"
+                      viewBox="0 0 20 20"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="m4.5 10.5 3.5 3.5 7.5-8" />
+                    </svg>
                     Accommodation
-                  </span>
-
-                  <span class="flex items-center gap-2">
-                    <span class="text-stone-500">✓</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <svg
+                      class="size-4 shrink-0 text-emerald-700"
+                      viewBox="0 0 20 20"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="m4.5 10.5 3.5 3.5 7.5-8" />
+                    </svg>
                     All meals
-                  </span>
-
-                  <span class="flex items-center gap-2">
-                    <span class="text-stone-500">✓</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <svg
+                      class="size-4 shrink-0 text-emerald-700"
+                      viewBox="0 0 20 20"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="m4.5 10.5 3.5 3.5 7.5-8" />
+                    </svg>
                     Park fees
-                  </span>
-
-                  <span class="flex items-center gap-2">
-                    <span class="text-stone-500">✓</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <svg
+                      class="size-4 shrink-0 text-emerald-700"
+                      viewBox="0 0 20 20"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="m4.5 10.5 3.5 3.5 7.5-8" />
+                    </svg>
                     Guided game drives
-                  </span>
-                </div>
+                  </li>
+                </ul>
               </div>
 
               <a
                 href="#packages"
-                class="text-center md:text-left shrink-0 font-barlow text-xs font-medium uppercase tracking-widest text-gray-900 underline underline-offset-4 transition-colors hover:text-stone-500"
+                class="inline-flex w-full shrink-0 items-center justify-center rounded-md bg-gray-900 px-6 py-3.5 font-barlow text-xs font-medium uppercase tracking-widest text-white transition-colors hover:bg-stone-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-900 sm:w-auto"
               >
                 Explore packages
               </a>
@@ -453,7 +506,7 @@
       <!-- END QUICK SAFARI SUMMARY CARD -->
 
       <!-- HERO SECTION -->
-      <section class="mx-auto max-w-4xl px-6 py-8 text-center">
+      <section class="mx-auto max-w-4xl px-6 py-24 text-center">
         <div class="text-center">
           <p
             class="font-gelasio mb-4 flex items-center justify-center gap-4 text-xs font-medium uppercase tracking-[0.2em] text-gray-700"
@@ -590,88 +643,349 @@
         </div>
       </section>
 
-      <!-- SAFARI PACKAGE OPTIONS -->
-      <section class="mx-auto max-w-6xl px-5 py-12 md:py-16">
-        <div class="mx-auto mb-9 max-w-2xl text-center">
-          <p class="mb-3 font-barlow text-xs font-medium uppercase tracking-[0.2em] text-stone-500">
-            Your Kruger safari
-          </p>
-
-          <h2 class="mb-3 font-gelasio text-3xl text-gray-900 md:text-4xl">Choose your safari</h2>
-
-          <p class="text-sm leading-7 text-stone-600 md:text-base">
-            Whether you have five days or a full week, there's time to slow down, explore and experience more of Kruger
-            National Park.
+      <!-- EXAMPLE ITINERARY -->
+      <section
+        id="example-itinerary"
+        class="mx-auto w-full max-w-4xl px-4 py-16 sm:px-6 md:py-24"
+        aria-labelledby="itinerary-heading"
+      >
+        <!-- Heading -->
+        <div class="mx-auto max-w-2xl text-center">
+          <h2 id="itinerary-heading" class="font-gelasio text-3xl leading-tight text-balance text-gray-900 md:text-4xl">
+            Choose Your All Inclusive Kruger Safari Package
+          </h2>
+          <p class="mt-4 text-pretty leading-relaxed">
+            Every safari is planned around camp availability, so your route may differ. Here is how a typical trip runs.
+            You fly into Kruger Eastgate Airport, spend time in the Satara region, then finish in the south at Skukuza.
+            Then Fly out at Skukuza Airport. We stay a minimum of two nights at each camp, so you only unpack once per
+            stop.
           </p>
         </div>
 
-        <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
-          <!-- 5 DAYS -->
-          <div
-            class="relative overflow-hidden rounded-lg border border-stone-300/70 bg-[#FFFCFA] p-6 text-center transition-shadow duration-300 hover:shadow-md"
+        <!-- Tabs -->
+        <div
+          role="tablist"
+          aria-label="Safari length"
+          class="mx-auto mt-10 grid max-w-md grid-cols-3 gap-1 rounded-lg border border-stone-300/70 bg-stone-100 p-1"
+        >
+          <button
+            type="button"
+            role="tab"
+            id="tab-5"
+            aria-controls="panel-5"
+            aria-selected="false"
+            tabindex="-1"
+            class="flex cursor-pointer flex-col items-center rounded-md px-2 py-2.5 text-stone-600 transition-colors hover:text-gray-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-900 aria-selected:bg-gray-900 aria-selected:text-white"
           >
-            <span
-              class="pointer-events-none absolute inset-1.5 rounded-md border border-stone-300/60"
-              aria-hidden="true"
-            ></span>
+            <span class="font-gelasio text-lg leading-none">5 days</span>
+            <span class="mt-1 font-barlow text-xs tracking-widest uppercase opacity-80">4 nights</span>
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-6"
+            aria-controls="panel-6"
+            aria-selected="true"
+            tabindex="0"
+            class="flex cursor-pointer flex-col items-center rounded-md px-2 py-2.5 text-stone-600 transition-colors hover:text-gray-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-900 aria-selected:bg-gray-900 aria-selected:text-white"
+          >
+            <span class="font-gelasio text-lg leading-none">6 days</span>
+            <span class="mt-1 font-barlow text-xs tracking-widest uppercase opacity-80">5 nights</span>
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-7"
+            aria-controls="panel-7"
+            aria-selected="false"
+            tabindex="-1"
+            class="flex cursor-pointer flex-col items-center rounded-md px-2 py-2.5 text-stone-600 transition-colors hover:text-gray-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-900 aria-selected:bg-gray-900 aria-selected:text-white"
+          >
+            <span class="font-gelasio text-lg leading-none">7 days</span>
+            <span class="mt-1 font-barlow text-xs tracking-widest uppercase opacity-80">6 nights</span>
+          </button>
+        </div>
 
-            <div class="relative">
-              <p class="mb-2 font-barlow text-xs uppercase tracking-[0.16em] text-stone-500">A shorter escape</p>
+        <!-- Card -->
+        <div class="relative isolate mt-6 overflow-hidden rounded-lg border border-stone-300/70 bg-[#FFFCFA] shadow-sm">
+          <span
+            class="pointer-events-none absolute inset-1.5 z-0 rounded-md border border-stone-300/70"
+            aria-hidden="true"
+          ></span>
 
-              <h3 class="font-gelasio text-3xl text-gray-900">5 days</h3>
+          <div class="relative z-10 px-5 py-8 sm:px-8 md:px-12 md:py-10">
+            <!-- ============ 5 DAYS ============ -->
+            <div
+              id="panel-5"
+              role="tabpanel"
+              aria-labelledby="tab-5"
+              tabindex="0"
+              hidden
+              class="focus-visible:outline-none"
+            >
+              <ul class="flex flex-wrap justify-center gap-2" aria-label="Where you stay">
+                <li class="rounded-full border border-stone-300 px-4 py-1.5 text-sm text-gray-900">
+                  Satara <span class="text-stone-500">2 nights</span>
+                </li>
+                <li class="rounded-full border border-stone-300 px-4 py-1.5 text-sm text-gray-900">
+                  Skukuza <span class="text-stone-500">2 nights</span>
+                </li>
+              </ul>
 
-              <p class="mt-3 text-sm leading-6 text-stone-600">
-                A wonderful introduction to Kruger, with time to explore its landscapes and wildlife.
-              </p>
+              <ol
+                class="relative mx-auto mt-8 max-w-2xl before:absolute before:top-2 before:bottom-2 before:left-4.5 before:w-px before:bg-stone-200"
+              >
+                <li class="relative pb-8 pl-14">
+                  <span
+                    class="absolute top-0 left-0 z-10 flex size-9 items-center justify-center rounded-full border border-stone-300 bg-[#FFFCFA] font-gelasio text-sm text-gray-900"
+                    >1</span
+                  >
+                  <h3 class="font-gelasio text-lg text-gray-900">Arrive and settle in at Satara</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-stone-600">
+                    Land at Kruger Eastgate Airport, meet Eugene and drive into the park. Check in at your rest camp,
+                    then head out on your first afternoon game drive.
+                  </p>
+                </li>
+                <li class="relative pb-8 pl-14">
+                  <span
+                    class="absolute top-0 left-0 z-10 flex size-9 items-center justify-center rounded-full border border-stone-300 bg-[#FFFCFA] font-gelasio text-sm text-gray-900"
+                    >2</span
+                  >
+                  <h3 class="font-gelasio text-lg text-gray-900">Full day in the Satara region</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-stone-600">
+                    An early morning drive across the open plains, a rest at camp through the midday heat, then an
+                    afternoon drive.
+                  </p>
+                </li>
+                <li class="relative pb-8 pl-14">
+                  <span
+                    class="absolute top-0 left-0 z-10 flex size-9 items-center justify-center rounded-full border border-stone-300 bg-[#FFFCFA] font-gelasio text-sm text-gray-900"
+                    >3</span
+                  >
+                  <h3 class="font-gelasio text-lg text-gray-900">Drive south to Skukuza</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-stone-600">
+                    Game drive your way south, check in at Skukuza and spend the afternoon along the Sabie River.
+                  </p>
+                </li>
+                <li class="relative pb-8 pl-14">
+                  <span
+                    class="absolute top-0 left-0 z-10 flex size-9 items-center justify-center rounded-full border border-stone-300 bg-[#FFFCFA] font-gelasio text-sm text-gray-900"
+                    >4</span
+                  >
+                  <h3 class="font-gelasio text-lg text-gray-900">Full day around Skukuza</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-stone-600">
+                    Morning and afternoon game drives through the south, where the park is at its busiest for wildlife.
+                  </p>
+                </li>
+                <li class="relative pl-14">
+                  <span
+                    class="absolute top-0 left-0 z-10 flex size-9 items-center justify-center rounded-full border border-stone-300 bg-[#FFFCFA] font-gelasio text-sm text-gray-900"
+                    >5</span
+                  >
+                  <h3 class="font-gelasio text-lg text-gray-900">Final drive and departure</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-stone-600">
+                    One last morning drive before breakfast and your onward journey.
+                  </p>
+                </li>
+              </ol>
             </div>
-          </div>
 
-          <!-- 6 DAYS -->
-          <div
-            class="relative overflow-hidden rounded-lg border border-stone-400/80 bg-[#F7F1E9] p-6 text-center transition-shadow duration-300 hover:shadow-md"
-          >
-            <span
-              class="pointer-events-none absolute inset-1.5 rounded-md border border-stone-400/60"
-              aria-hidden="true"
-            ></span>
+            <!-- ============ 6 DAYS ============ -->
+            <div id="panel-6" role="tabpanel" aria-labelledby="tab-6" tabindex="0" class="focus-visible:outline-none">
+              <ul class="flex flex-wrap justify-center gap-2" aria-label="Where you stay">
+                <li class="rounded-full border border-stone-300 px-4 py-1.5 text-sm text-gray-900">
+                  Satara <span class="text-stone-500">3 nights</span>
+                </li>
+                <li class="rounded-full border border-stone-300 px-4 py-1.5 text-sm text-gray-900">
+                  Skukuza <span class="text-stone-500">2 nights</span>
+                </li>
+              </ul>
 
-            <div class="relative">
-              <p class="mb-2 font-barlow text-xs uppercase tracking-[0.16em] text-stone-600">Most popular</p>
-
-              <h3 class="font-gelasio text-3xl text-gray-900">6 days</h3>
-
-              <p class="mt-3 text-sm leading-6 text-stone-600">
-                A little more time in the park to discover different areas and enjoy the experience.
-              </p>
+              <ol
+                class="relative mx-auto mt-8 max-w-2xl before:absolute before:top-2 before:bottom-2 before:left-4.5 before:w-px before:bg-stone-200"
+              >
+                <li class="relative pb-8 pl-14">
+                  <span
+                    class="absolute top-0 left-0 z-10 flex size-9 items-center justify-center rounded-full border border-stone-300 bg-[#FFFCFA] font-gelasio text-sm text-gray-900"
+                    >1</span
+                  >
+                  <h3 class="font-gelasio text-lg text-gray-900">Arrive and settle in at Satara</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-stone-600">
+                    Land at Kruger Eastgate Airport, meet Eugene and drive into the park. Check in at your rest camp,
+                    then head out on your first afternoon game drive.
+                  </p>
+                </li>
+                <li class="relative pb-8 pl-14">
+                  <span
+                    class="absolute top-0 left-0 z-10 flex size-9 items-center justify-center rounded-full border border-stone-300 bg-[#FFFCFA] font-gelasio text-sm text-gray-900"
+                    >2</span
+                  >
+                  <h3 class="font-gelasio text-lg text-gray-900">Full day in the Satara region</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-stone-600">
+                    An early morning drive across the open plains, a rest at camp through the midday heat, then an
+                    afternoon drive.
+                  </p>
+                </li>
+                <li class="relative pb-8 pl-14">
+                  <span
+                    class="absolute top-0 left-0 z-10 flex size-9 items-center justify-center rounded-full border border-stone-300 bg-[#FFFCFA] font-gelasio text-sm text-gray-900"
+                    >3</span
+                  >
+                  <h3 class="font-gelasio text-lg text-gray-900">A second day, a different route</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-stone-600">
+                    With no packing today, we take a different loop and go further, with time to wait at the sightings
+                    worth waiting for.
+                  </p>
+                </li>
+                <li class="relative pb-8 pl-14">
+                  <span
+                    class="absolute top-0 left-0 z-10 flex size-9 items-center justify-center rounded-full border border-stone-300 bg-[#FFFCFA] font-gelasio text-sm text-gray-900"
+                    >4</span
+                  >
+                  <h3 class="font-gelasio text-lg text-gray-900">Drive south to Skukuza</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-stone-600">
+                    Game drive your way south, check in at Skukuza and spend the afternoon along the Sabie River.
+                  </p>
+                </li>
+                <li class="relative pb-8 pl-14">
+                  <span
+                    class="absolute top-0 left-0 z-10 flex size-9 items-center justify-center rounded-full border border-stone-300 bg-[#FFFCFA] font-gelasio text-sm text-gray-900"
+                    >5</span
+                  >
+                  <h3 class="font-gelasio text-lg text-gray-900">Full day around Skukuza</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-stone-600">
+                    Morning and afternoon game drives through the south, where the park is at its busiest for wildlife.
+                  </p>
+                </li>
+                <li class="relative pl-14">
+                  <span
+                    class="absolute top-0 left-0 z-10 flex size-9 items-center justify-center rounded-full border border-stone-300 bg-[#FFFCFA] font-gelasio text-sm text-gray-900"
+                    >6</span
+                  >
+                  <h3 class="font-gelasio text-lg text-gray-900">Final drive and departure</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-stone-600">
+                    One last morning drive before breakfast and your onward journey.
+                  </p>
+                </li>
+              </ol>
             </div>
-          </div>
 
-          <!-- 7 DAYS -->
-          <div
-            class="relative overflow-hidden rounded-lg border border-stone-300/70 bg-[#FFFCFA] p-6 text-center transition-shadow duration-300 hover:shadow-md"
-          >
-            <span
-              class="pointer-events-none absolute inset-1.5 rounded-md border border-stone-300/60"
-              aria-hidden="true"
-            ></span>
+            <!-- ============ 7 DAYS ============ -->
+            <div
+              id="panel-7"
+              role="tabpanel"
+              aria-labelledby="tab-7"
+              tabindex="0"
+              hidden
+              class="focus-visible:outline-none"
+            >
+              <ul class="flex flex-wrap justify-center gap-2" aria-label="Where you stay">
+                <li class="rounded-full border border-stone-300 px-4 py-1.5 text-sm text-gray-900">
+                  Olifants <span class="text-stone-500">2 nights</span>
+                </li>
+                <li class="rounded-full border border-stone-300 px-4 py-1.5 text-sm text-gray-900">
+                  Satara <span class="text-stone-500">2 nights</span>
+                </li>
+                <li class="rounded-full border border-stone-300 px-4 py-1.5 text-sm text-gray-900">
+                  Skukuza <span class="text-stone-500">2 nights</span>
+                </li>
+              </ul>
 
-            <div class="relative">
-              <p class="mb-2 font-barlow text-xs uppercase tracking-[0.16em] text-stone-500">The longer journey</p>
+              <ol
+                class="relative mx-auto mt-8 max-w-2xl before:absolute before:top-2 before:bottom-2 before:left-4.5 before:w-px before:bg-stone-200"
+              >
+                <li class="relative pb-8 pl-14">
+                  <span
+                    class="absolute top-0 left-0 z-10 flex size-9 items-center justify-center rounded-full border border-stone-300 bg-[#FFFCFA] font-gelasio text-sm text-gray-900"
+                    >1</span
+                  >
+                  <h3 class="font-gelasio text-lg text-gray-900">Arrive and settle in at Olifants</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-stone-600">
+                    Land at Kruger Eastgate Airport, meet Eugene and drive into the park. Check in at Olifants, perched
+                    above the river, then enjoy an afternoon game drive.
+                  </p>
+                </li>
+                <li class="relative pb-8 pl-14">
+                  <span
+                    class="absolute top-0 left-0 z-10 flex size-9 items-center justify-center rounded-full border border-stone-300 bg-[#FFFCFA] font-gelasio text-sm text-gray-900"
+                    >2</span
+                  >
+                  <h3 class="font-gelasio text-lg text-gray-900">Full day around Olifants</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-stone-600">
+                    Morning and afternoon drives along the Olifants River and the quieter roads of the central park.
+                  </p>
+                </li>
+                <li class="relative pb-8 pl-14">
+                  <span
+                    class="absolute top-0 left-0 z-10 flex size-9 items-center justify-center rounded-full border border-stone-300 bg-[#FFFCFA] font-gelasio text-sm text-gray-900"
+                    >3</span
+                  >
+                  <h3 class="font-gelasio text-lg text-gray-900">Move on to Satara</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-stone-600">
+                    Game drive south to Satara, check in and spend the afternoon on the open plains.
+                  </p>
+                </li>
+                <li class="relative pb-8 pl-14">
+                  <span
+                    class="absolute top-0 left-0 z-10 flex size-9 items-center justify-center rounded-full border border-stone-300 bg-[#FFFCFA] font-gelasio text-sm text-gray-900"
+                    >4</span
+                  >
+                  <h3 class="font-gelasio text-lg text-gray-900">Full day in the Satara region</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-stone-600">
+                    An early morning drive, a rest at camp through the midday heat, then an afternoon drive.
+                  </p>
+                </li>
+                <li class="relative pb-8 pl-14">
+                  <span
+                    class="absolute top-0 left-0 z-10 flex size-9 items-center justify-center rounded-full border border-stone-300 bg-[#FFFCFA] font-gelasio text-sm text-gray-900"
+                    >5</span
+                  >
+                  <h3 class="font-gelasio text-lg text-gray-900">Drive south to Skukuza</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-stone-600">
+                    Game drive your way south, check in at Skukuza and spend the afternoon along the Sabie River.
+                  </p>
+                </li>
+                <li class="relative pb-8 pl-14">
+                  <span
+                    class="absolute top-0 left-0 z-10 flex size-9 items-center justify-center rounded-full border border-stone-300 bg-[#FFFCFA] font-gelasio text-sm text-gray-900"
+                    >6</span
+                  >
+                  <h3 class="font-gelasio text-lg text-gray-900">Full day around Skukuza</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-stone-600">
+                    Morning and afternoon game drives through the south, where the park is at its busiest for wildlife.
+                  </p>
+                </li>
+                <li class="relative pl-14">
+                  <span
+                    class="absolute top-0 left-0 z-10 flex size-9 items-center justify-center rounded-full border border-stone-300 bg-[#FFFCFA] font-gelasio text-sm text-gray-900"
+                    >7</span
+                  >
+                  <h3 class="font-gelasio text-lg text-gray-900">Final drive and departure</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-stone-600">
+                    One last morning drive before breakfast and your onward journey.
+                  </p>
+                </li>
+              </ol>
+            </div>
 
-              <h3 class="font-gelasio text-3xl text-gray-900">7 days</h3>
-
-              <p class="mt-3 text-sm leading-6 text-stone-600">
-                Settle into the rhythm of Kruger and enjoy a longer, more unhurried safari.
+            <!-- Footer note + CTA -->
+            <div class="mt-10 flex flex-col items-center gap-5 border-t border-stone-200 pt-8 text-center">
+              <p class="max-w-md text-sm leading-relaxed text-stone-600">
+                Camps and the number of nights at each depend on availability. Tell us your dates and we will plan the
+                best route.
               </p>
+              <a
+                href="#packages"
+                class="inline-flex w-full items-center justify-center rounded-md bg-gray-900 px-6 py-3.5 font-barlow text-xs font-medium tracking-widest text-white uppercase transition-colors hover:bg-stone-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-900 sm:w-auto"
+              >
+                Get your itinerary
+              </a>
             </div>
           </div>
         </div>
-
-        <p class="mt-6 text-center font-barlow text-xs uppercase tracking-wider text-stone-500">
-          All packages include accommodation, meals and privately guided game drives.
-        </p>
       </section>
-      <!-- END SAFARI PACKAGE OPTIONS -->
+
+      <!-- END EXAMPLE ITINERARY -->
 
       <section class="mx-auto max-w-5xl px-4 py-16 text-center text-black">
         <h2 class="font-gelasio text-3xl sm:text-4xl">Pricing</h2>
@@ -1095,6 +1409,39 @@
     </footer>
     <script>
       document.getElementById("current-year").textContent = new Date().getFullYear();
+    </script>
+
+    <script>
+      // Tabs: click + arrow keys / Home / End. All panels stay in the HTML so they can be indexed.
+      (() => {
+        const tabs = [...document.querySelectorAll('#example-itinerary [role="tab"]')];
+
+        const select = (tab, focus = false) => {
+          tabs.forEach((t) => {
+            const active = t === tab;
+            t.setAttribute("aria-selected", active);
+            t.tabIndex = active ? 0 : -1;
+            document.getElementById(t.getAttribute("aria-controls")).hidden = !active;
+          });
+          if (focus) tab.focus();
+        };
+
+        tabs.forEach((tab, i) => {
+          tab.addEventListener("click", () => select(tab));
+          tab.addEventListener("keydown", (e) => {
+            const keys = {
+              ArrowRight: (i + 1) % tabs.length,
+              ArrowLeft: (i - 1 + tabs.length) % tabs.length,
+              Home: 0,
+              End: tabs.length - 1,
+            };
+            if (e.key in keys) {
+              e.preventDefault();
+              select(tabs[keys[e.key]], true);
+            }
+          });
+        });
+      })();
     </script>
     <script type="module" src="/src/main.js"></script>
   </body>
