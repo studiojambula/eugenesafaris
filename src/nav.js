@@ -13,6 +13,8 @@ const dropdown = document.querySelector("#safaris-dropdown");
 const dropdownWrapper = document.querySelector("#safaris-dropdown-wrapper");
 const dropdownChevron = document.querySelector("#safaris-chevron");
 
+// The standalone 404 and 410 pages do not use the site navigation.
+if (header) {
 // Only pages with a hero image use the transparent header.
 const isPhotoHeader = header.dataset.headerTheme === "photo";
 let mobileMenuOpen = false;
@@ -65,6 +67,12 @@ const openDropdown = () => {
   dropdownToggle.setAttribute("aria-expanded", "true");
   dropdownChevron.classList.add("rotate-180");
 };
+
+const currentPath = window.location.pathname.replace(/\/?$/, "/");
+document.querySelectorAll("#site-header a[href], #mobile-menu a[href]").forEach((link) => {
+  const linkPath = new URL(link.href, window.location.origin).pathname.replace(/\/?$/, "/");
+  if (linkPath === currentPath) link.setAttribute("aria-current", "page");
+});
 
 dropdownToggle.addEventListener("click", (event) => {
   event.stopPropagation();
@@ -171,3 +179,4 @@ window.matchMedia("(min-width: 1024px)").addEventListener("change", (event) => {
     closeDropdown();
   }
 });
+}
