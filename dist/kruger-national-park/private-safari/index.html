@@ -28,42 +28,36 @@
     <!-- Structured Data (Kruger Private Safaris) -->
 
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "item": {
-              "@id": "https://eugenesafaris.com/",
-              "name": "Home"
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "item": {
-              "@id": "https://eugenesafaris.com/kruger-national-park/",
-              "name": "Kruger Park"
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "item": {
-              "@id": "https://eugenesafaris.com/kruger-national-park/private-safari/",
-              "name": "Private Safari"
-            }
-          }
-        ]
-      }
-    </script>
-    <script type="module" crossorigin src="/assets/main-C7YTFoJM.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/main-DAfgM5m7.css">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "HOME",
+      "item": "https://eugenesafaris.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "KRUGER NATIONAL PARK",
+      "item": "https://eugenesafaris.com/kruger-national-park/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "PRIVATE DAY SAFARIS",
+      "item": "https://eugenesafaris.com/kruger-national-park/private-safari/"
+    }
+  ]
+}
+</script>
+    <script type="module" crossorigin src="/assets/main-CMnDZInh.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/main-DrsNrZ2O.css">
   </head>
   <body class="antialiased">
-    <!-- #region Navbar -->
+    <!--NAVBAR -->
     <header
       id="site-header"
       data-header-theme="photo"
@@ -194,7 +188,6 @@
         <!-- Mobile menu toggle (right) -->
         <button
           id="menu-toggle"
-          tabindex="-1"
           type="button"
           class="group/burger flex size-11 items-center justify-center text-white transition-colors duration-200 [-webkit-tap-highlight-color:transparent] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-mist-700 group-data-[scrolled=true]:text-charcoal lg:hidden"
           aria-label="Open navigation menu"
@@ -306,17 +299,17 @@
         </div>
       </div>
     </aside>
-    <!-- #endregion -->
     <main>
+      <!-- HERO -->
       <section
-        class="relative isolate flex min-h-112.5 h-[65vh] max-h-212.5 flex-col overflow-hidden"
+        class="relative isolate flex min-h-136 flex-col overflow-hidden sm:h-[70vh] sm:max-h-212"
         aria-labelledby="page-title"
       >
         <!-- Background image -->
         <picture class="absolute inset-0 -z-20">
           <img
             src="/images/private-safari/honey-badger-pair.webp"
-            alt="two honey badger moving through Mopane woodland near Phalaborwa Gate"
+            alt="Young male lion sleeping on a gravel road in Kruger National Park"
             width="5840"
             height="4672"
             class="h-full w-full object-cover object-center"
@@ -325,66 +318,174 @@
           />
         </picture>
 
-        <!-- Dark overlay -->
-        <div class="absolute inset-0 -z-10 bg-black/20"></div>
+        <!-- Overlay: darker at top (breadcrumb) and centre-bottom (text) so white text always passes contrast -->
+        <div class="absolute inset-0 -z-10 bg-linear-to-b from-black/55 via-black/35 to-black/55"></div>
 
-        <!-- Breadcrumb navigation -->
-        <div class="mx-auto w-full max-w-7xl px-5 pt-18 lg:pt-24 lg:px-3 font-barlow">
-          <nav aria-label="Breadcrumb">
-            <ol class="flex flex-wrap items-center justify-center font-normal text-white lg:justify-start lg:text-md">
+        <!-- Breadcrumb -->
+        <div class="mx-auto w-full max-w-7xl px-5 pt-24 font-barlow lg:px-10 lg:pt-28">
+          <nav aria-label="Breadcrumb" class="font-barlow">
+            <ol class="flex flex-wrap items-center justify-center text-sm font-normal text-white lg:justify-start">
               <li class="flex items-center">
-                <a href="/" class="transition-colors hover:text-mist-300"> HOME </a>
-                <span class="mx-2 text-white/50">/</span>
+                <a href="/" class="transition-colors hover:text-white/70">HOME</a>
+                <span class="mx-2 text-white/50" aria-hidden="true">/</span>
               </li>
-
               <li class="flex items-center">
-                <a href="/kruger-national-park/" class="transition-colors hover:text-mist-300">
-                  KRUGER NATIONAL PARK
-                </a>
-                <span class="mx-2 text-white/50">/</span>
+                <a href="/kruger-national-park/" class="transition-colors hover:text-white/70">KRUGER NATIONAL PARK</a>
+                <span class="mx-2 text-white/50" aria-hidden="true">/</span>
               </li>
-
-              <li class="text-white underline underline-offset-2" aria-current="page">PRIVATE SAFARI</li>
+              <li class="underline underline-offset-2" aria-current="page">PRIVATE DAY SAFARIS</li>
             </ol>
           </nav>
         </div>
-      </section>
-      <!-- HERO SECTION -->
-      <section class="mx-auto max-w-4xl px-6 py-8 text-center">
-        <div class="text-center">
-          <p
-            class="font-gelasio mb-4 flex items-center justify-center gap-4 text-xs font-medium uppercase tracking-[0.2em] text-gray-700"
+
+        <!-- Hero content (bottom padding leaves room for the summary card overlap) -->
+        <div
+          class="mx-auto flex w-full max-w-3xl flex-1 flex-col items-center justify-center px-5 pt-6 pb-24 text-center sm:pb-40"
+        >
+          <h1
+            id="page-title"
+            class="font-gelasio text-[2rem] leading-tight text-balance text-white text-shadow-soft sm:text-5xl"
           >
-            <span class="h-px w-2 bg-gray-400"></span>
-            Safaris
-            <span class="h-px w-2 bg-gray-400"></span>
+            <span class="mb-3 block font-cinzel text-xl font-medium tracking-wide sm:text-2xl"
+              >Kruger National Park</span
+            >
+            <span class="block md:inline">Private</span>
+            <span class="block md:inline">Day Safaris</span>
+          </h1>
+
+          <p class="mt-5 max-w-xl text-pretty text-base leading-relaxed text-white/90 sm:text-lg">
+            Stay outside Kruger and join Eugene for a private guided day inside the park. The starting rate is R6,400
+            for two guests per day. Accommodation and meals are not included.
           </p>
 
-          <h1 class="mb-6 text-2xl font-gelasio text-gray-900 md:text-4xl">
-            <span class="font-cinzel font-medium text-lg md:text-2xl">Kruger National Park </span> <br />
-            private safari
-          </h1>
-          <p>
-            A private safari in
+          <div class="mt-7 flex w-full max-w-sm flex-col gap-3 sm:w-auto sm:max-w-none sm:flex-row">
             <a
-              href="/kruger-national-park/"
-              class="underline hover:underline underline-offset-[3px] decoration-1 decoration-amber-500 hover:decoration-2"
-              >Kruger National Park</a
+              href="/contact/"
+              class="inline-flex items-center justify-center rounded-md bg-white px-7 py-3.5 font-barlow text-xs font-medium tracking-widest text-gray-900 uppercase transition-colors hover:bg-stone-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
             >
-            gives you something a shared game drive cannot: the freedom to experience the park with your own people, at
-            your own pace.
+              Enquire about a private safari
+            </a>
+            <a
+              href="#safari-day"
+              class="inline-flex items-center justify-center rounded-md border border-white/70 px-7 py-3.5 font-barlow text-xs font-medium tracking-widest text-white uppercase transition-colors hover:bg-white/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            >
+              See your day in Kruger
+            </a>
+          </div>
+
+          <!-- REVIEW COUNT CHECK: hero currently says 5.0 from 5; review section lists 3. Preserve both until Eugene confirms the correct count. -->
+          <!-- Trust line -->
+          <p class="mt-6 flex flex-wrap items-center justify-center gap-x-2 text-sm text-white/90">
+            <span class="tracking-wider text-amber-300" aria-hidden="true">★★★★★</span>
+            <span
+              >5.0 from 5
+              <a
+                href="https://g.page/r/CT4xG6jMOpXmEBI"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="hover:underline hover:underline-offset-[3px] decoration-amber-600 decoration-1 hover:decoration-2 transition-all duration-300 ease-out"
+              >
+                Google reviews
+              </a></span
+            >
           </p>
-          <p>
-            When you book a private safari with Eugene Safaris, the vehicle is exclusively yours. Whether you are
-            travelling as a couple, with family or with friends, you don't have to share your day with strangers who may
-            have completely different ideas about what makes a great safari.
-          </p>
-          <p>
-            I personally guide every safari, and I involve you in the decisions we make throughout the day. You can tell
-            me what you are interested in, how you are feeling, what you would like to spend more time doing, and when
-            you have had enough.
-          </p>
-          <p>Because this is your safari.</p>
+        </div>
+      </section>
+
+      <!-- QUICK SAFARI SUMMARY CARD -->
+      <section
+        class="relative z-10 mx-auto -mt-14 w-full max-w-5xl px-4 sm:-mt-24 sm:px-6"
+        id="pricing"
+        aria-label="Private safari rate and overview"
+      >
+        <div class="relative isolate overflow-hidden rounded-lg border border-stone-300/70 bg-[#FFFCFA] shadow-sm">
+          <span
+            class="pointer-events-none absolute inset-1.5 z-0 rounded-md border border-stone-300/70"
+            aria-hidden="true"
+          ></span>
+
+          <div class="relative z-10 px-4 py-6 sm:px-8 md:px-12 md:py-10">
+            <dl class="grid grid-cols-2 text-center md:grid-cols-4">
+              <div
+                class="flex flex-col items-center border-stone-200 px-3 py-6 max-md:border-b max-md:border-r md:px-4 md:py-1"
+              >
+                <dt class="mb-2 font-barlow text-xs uppercase tracking-widest text-stone-500">Starting from</dt>
+                <dd class="font-gelasio text-2xl leading-tight text-gray-900 md:text-3xl">R6,400</dd>
+                <dd class="mt-1 text-balance text-sm text-stone-500">Per day for two guests</dd>
+              </div>
+
+              <div
+                class="flex flex-col items-center border-stone-200 px-3 py-6 max-md:border-b md:border-l md:px-4 md:py-1"
+              >
+                <dt class="mb-2 font-barlow text-xs uppercase tracking-widest text-stone-500">Duration</dt>
+                <dd class="font-gelasio text-2xl leading-tight text-gray-900 md:text-3xl">1 Full day</dd>
+                <dd class="mt-1 text-balance text-sm text-stone-500">Choose your safari length</dd>
+              </div>
+
+              <div
+                class="flex flex-col items-center border-stone-200 px-3 py-6 max-md:border-r md:border-l md:px-4 md:py-1"
+              >
+                <dt class="mb-2 font-barlow text-xs uppercase tracking-widest text-stone-500">Accommodation</dt>
+                <dd class="font-gelasio text-xl leading-tight text-gray-900 md:text-2xl">Outside Kruger</dd>
+                <dd class="mt-1 text-balance text-sm text-stone-500">Marloth/Hoedspruit</dd>
+              </div>
+
+              <div class="flex flex-col items-center border-stone-200 px-3 py-6 md:border-l md:px-4 md:py-1">
+                <dt class="mb-2 font-barlow text-xs uppercase tracking-widest text-stone-500">Your guide</dt>
+                <dd class="font-gelasio text-xl leading-tight text-gray-900 md:text-2xl">Eugene</dd>
+                <dd class="mt-1 text-balance text-sm text-stone-500">Personally guided safaris</dd>
+              </div>
+            </dl>
+
+            <div class="my-6 h-px bg-stone-200 md:my-8" aria-hidden="true"></div>
+
+            <div
+              class="flex flex-col items-center gap-6 text-center md:flex-row md:justify-between md:gap-8 md:text-left"
+            >
+              <div class="min-w-0">
+                <p class="mb-3 font-barlow text-xs uppercase tracking-widest text-stone-500">Included in your safari</p>
+                <ul class="flex flex-wrap justify-center gap-x-6 gap-y-2.5 text-sm text-gray-800 md:justify-start">
+                  <li class="flex items-center gap-2">
+                    <svg
+                      class="size-4 shrink-0 text-emerald-700"
+                      viewBox="0 0 20 20"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="m4.5 10.5 3.5 3.5 7.5-8" />
+                    </svg>
+                    Private vehicle
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <svg
+                      class="size-4 shrink-0 text-emerald-700"
+                      viewBox="0 0 20 20"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="m4.5 10.5 3.5 3.5 7.5-8" />
+                    </svg>
+                    Guided game drives
+                  </li>
+                </ul>
+              </div>
+
+              <a
+                href="#pricing"
+                class="inline-flex w-full shrink-0 items-center justify-center rounded-md bg-gray-900 px-6 py-3.5 font-barlow text-xs font-medium tracking-widest text-white uppercase transition-colors hover:bg-stone-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-900 sm:w-auto"
+              >
+                See pricing
+              </a>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -552,7 +653,13 @@
               class="underline hover:underline underline-offset-[3px] decoration-1 decoration-amber-500 hover:decoration-2"
               >Marloth Park</a
             >
-            in southern Kruger or Hoedspruit in the central Lowveld. If you’re flying in, I can also collect you from
+            in southern Kruger or
+            <a
+              href="/kruger-national-park/private-safari/hoedspruit/"
+              class="underline hover:underline underline-offset-[3px] decoration-1 decoration-amber-500 hover:decoration-2"
+              >Hoedspruit</a
+            >
+            in the central Lowveld. If you’re flying in, I can also collect you from
             the
             <a
               href="/kruger-national-park/airports/"
@@ -569,7 +676,7 @@
       <section class="max-w-3xl text-center mx-auto py-12">
         <div class="container px-4">
           <!-- Clean, high-converting H1 aligned with transactional intent -->
-          <h2 class="font-bold py-8">Your day in Kruger</h2>
+          <h2 id="safari-day" class="font-bold py-8">Your day in Kruger</h2>
 
           <p>You may come hoping to see a particular animal.</p>
           <p>You may have a list of things you want to experience.</p>
@@ -616,7 +723,9 @@
         </div>
       </section>
     </main>
-    <!-- Footer-->
+
+    <!-- Psalms 23:1–6 -->
+
     <footer class="bg-linen text-gray-800 font-avenir">
       <div
         class="max-w-6xl mx-auto text-center md:text-start px-6 lg:px-12 py-12 grid grid-cols-1 md:grid-cols-3 gap-12"
@@ -628,7 +737,7 @@
             <li>
               Cell:
               <a
-                href="tel:+27964872495"
+                href="tel:+27749475725"
                 class="hover:underline hover:underline-offset-[3px] decoration-amber-600 decoration-1 hover:decoration-2 transition-all duration-300 ease-out"
               >
                 +27 (074) 947 5725
@@ -670,9 +779,7 @@
                 Home
               </a>
             </li>
-            <li></li>
-            <li></li>
-            <li></li>
+
             <li>
               <a
                 href="/about/"
@@ -744,7 +851,9 @@
         <div
           class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col-reverse md:flex-row items-center justify-between text-xs text-gray-600"
         >
-          <div class="text-center md:text-left">&copy; 2026 Eugene Safaris. All rights reserved.</div>
+          <div class="text-center md:text-left">
+            &copy; <span id="current-year">2026</span> Eugene Safaris. All rights reserved.
+          </div>
 
           <div class="flex space-x-4 justify-center md:justify-end mt-4 md:mt-0 mb-4 md:mb-0">
             <a
@@ -780,6 +889,5 @@
         </div>
       </div>
     </footer>
-    <!-- Psalms 23:1–6 -->
   </body>
 </html>

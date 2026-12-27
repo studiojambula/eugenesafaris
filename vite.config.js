@@ -58,6 +58,8 @@ export default defineConfig({
         // Other Pages
         404: resolve(root, "404.html"),
         410: resolve(root, "410.html"),
+        booking: path.resolve(__dirname, "booking/index.html"),
+        safariavailability: path.resolve(__dirname, "booking/safari-availability/index.html"),
       },
     },
   },

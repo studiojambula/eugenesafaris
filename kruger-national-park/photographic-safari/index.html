@@ -8,7 +8,7 @@
     <title>Photographic Safaris in Kruger National Park | Eugene Safaris</title>
     <meta
       name="description"
-      content="Join an unforgettable photographic safari in Kruger National Park. Capture stunning wildlife shots with expert guides."
+      content="Explore Kruger National Park with Eugene on a private photographic safari, with time to observe wildlife, light and changing habitats."
     />
     <!-- Links -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -25,37 +25,31 @@
     <meta name="robots" content="index, follow" />
     <!-- JSON-LD BreadcrumbList Photographic Safari Page -->
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "item": {
-              "@id": "https://eugenesafaris.com/",
-              "name": "Home"
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "item": {
-              "@id": "https://eugenesafaris.com/kruger-national-park/",
-              "name": "Kruger Park"
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "item": {
-              "@id": "https://eugenesafaris.com/kruger-national-park/photographic-safari/",
-              "name": "Photographic Safari"
-            }
-          }
-        ]
-      }
-    </script>
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "HOME",
+      "item": "https://eugenesafaris.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "KRUGER NATIONAL PARK",
+      "item": "https://eugenesafaris.com/kruger-national-park/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "PHOTOGRAPHIC SAFARIS",
+      "item": "https://eugenesafaris.com/kruger-national-park/photographic-safari/"
+    }
+  ]
+}
+</script>
   </head>
   <body class="antialiased">
 <!--NAVBAR -->
@@ -302,83 +296,86 @@
 </aside>
 <main>
       <section
-        class="relative isolate flex min-h-112.5 h-[65vh] max-h-212.5 flex-col overflow-hidden"
+        class="relative isolate flex min-h-136 flex-col overflow-hidden sm:h-[70vh] sm:max-h-212"
         aria-labelledby="page-title"
       >
-        <!-- Background image -->
         <picture class="absolute inset-0 -z-20">
           <img
             src="/images/photographic-safaris/leopard-back-kruger.webp"
             alt="Leopard crossing tarred road near napi boulders in Southern Kruger"
             width="1905"
             height="1270"
-            class="h-full w-full scale-[1.01] object-cover object-center blur-[0.3px]"
+            class="h-full w-full object-cover object-center"
             fetchpriority="high"
             loading="eager"
           />
         </picture>
-
-        <!-- Dark overlay -->
-        <div class="absolute inset-0 -z-10 bg-linear-to-b from-black/15 via-black/20 to-black/30"></div>
-
-        <!-- Breadcrumb navigation -->
-        <div class="mx-auto w-full max-w-7xl px-5 pt-18 lg:pt-24 lg:px-3 font-barlow">
-          <nav aria-label="Breadcrumb">
-            <ol class="flex flex-wrap items-center justify-center font-normal text-white lg:justify-start lg:text-md">
+        <div class="absolute inset-0 -z-10 bg-linear-to-b from-black/55 via-black/35 to-black/55"></div>
+        <div class="mx-auto w-full max-w-7xl px-5 pt-24 font-barlow lg:px-10 lg:pt-28">
+          <nav aria-label="Breadcrumb" class="font-barlow">
+            <ol class="flex flex-wrap items-center justify-center text-sm font-normal text-white lg:justify-start">
               <li class="flex items-center">
-                <a href="/" class="transition-colors hover:text-mist-300"> HOME </a>
-                <span class="mx-2 text-white/50">/</span>
+                <a href="/" class="transition-colors hover:text-white/70">HOME</a>
+                <span class="mx-2 text-white/50" aria-hidden="true">/</span>
               </li>
-
               <li class="flex items-center">
-                <a href="/kruger-national-park/" class="transition-colors hover:text-mist-300">
-                  KRUGER NATIONAL PARK
-                </a>
-                <span class="mx-2 text-white/50">/</span>
+                <a href="/kruger-national-park/" class="transition-colors hover:text-white/70">KRUGER NATIONAL PARK</a>
+                <span class="mx-2 text-white/50" aria-hidden="true">/</span>
               </li>
-
-              <li class="text-white underline underline-offset-2" aria-current="page">PHOTOGRAPHIC SAFARIS</li>
+              <li class="underline underline-offset-2" aria-current="page">PHOTOGRAPHIC SAFARIS</li>
             </ol>
           </nav>
         </div>
-      </section>
-
-      <!-- HERO SECTION -->
-      <section class="mx-auto max-w-4xl px-6 py-8 text-center">
-        <div class="text-center">
-          <p
-            class="font-gelasio mb-4 flex items-center justify-center gap-4 text-xs font-medium uppercase tracking-[0.2em] text-gray-700"
-          >
-            <span class="h-px w-2 bg-gray-400"></span>
-            Safaris
-            <span class="h-px w-2 bg-gray-400"></span>
-          </p>
-
-          <h1 class="mb-6 text-2xl font-gelasio text-gray-900 md:text-4xl">
-            <span class="font-cinzel font-medium text-lg md:text-2xl">Kruger National Park </span> <br />
-            photographic safaris
+        <div class="mx-auto flex w-full max-w-3xl flex-1 flex-col items-center justify-center px-5 pt-6 pb-24 text-center sm:pb-40">
+          <h1 id="page-title" class="font-gelasio text-[2rem] leading-tight text-balance text-white text-shadow-soft sm:text-5xl">
+            <span class="mb-3 block font-cinzel text-xl font-medium tracking-wide sm:text-2xl">All-inclusive photography</span>
+            <span class="block md:inline">Photographic safaris in Kruger National Park</span>
           </h1>
-
-          <p class="text-base md:text-lg leading-relaxed mb-6">
-            Experience Kruger National Park through the lens of a photographic safari. Whether you are an experienced
-            wildlife photographer or simply enjoy capturing memorable moments, Eugene Safaris offers tailor-made
-            photographic safaris designed around your interests. With a
-            <a
-              href="/kruger-national-park/private-safari/"
-              class="underline hover:underline underline-offset-[3px] decoration-1 decoration-amber-500 hover:decoration-2"
-              >private guide</a
-            >, flexible game drives and an emphasis on patience and wildlife behavior, you'll have the opportunity to
-            photograph the Big Five, spectacular birdlife, dramatic landscapes and unforgettable African sunsets in one
-            of the world's most iconic wildlife destinations.
-          </p>
-          <p class="text-base md:text-lg leading-relaxed mb-6">
-            Our photographic safaris are ideal for photographers of all skill levels and can be customized to focus on
-            mammals, birds, predators or general wildlife photography. From the southern reaches of Kruger to the remote
-            northern wilderness, every safari is planned to maximize your time in the field and help you return home
-            with images you'll treasure for years to come.
-            <!-- NEW: Clean, High-Converting CTA Actions Area -->
-          </p>
+          <p class="mt-5 max-w-xl text-pretty text-base leading-relaxed text-white/90 sm:text-lg">A private, multi-day safari inside Kruger, with time for wildlife photography. Stay in SANParks bungalows inside the park, with full-day or split-day guided game drives, restaurant meals including lunch and dinner, and daily conservation fees included.</p>
+          <div class="mt-7 flex w-full max-w-sm flex-col gap-3 sm:w-auto sm:max-w-none sm:flex-row">
+            <a href="#pricing" class="inline-flex items-center justify-center rounded-md bg-white px-7 py-3.5 font-barlow text-xs font-medium tracking-widest text-gray-900 uppercase transition-colors hover:bg-stone-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">View package rates</a>
+            <a href="/contact/" class="inline-flex items-center justify-center rounded-md border border-white/70 px-7 py-3.5 font-barlow text-xs font-medium tracking-widest text-white uppercase transition-colors hover:bg-white/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Enquire with Eugene</a>
+          </div>
+          <p class="mt-6 text-sm text-white/90">Privately guided by Eugene · Staying inside Kruger National Park</p>
         </div>
+      </section>
+      <section id="pricing" class="mx-auto max-w-6xl px-5 py-12 sm:px-6 md:py-16" aria-labelledby="pricing-heading">
+        <div class="mx-auto max-w-3xl text-center">
+          <p class="font-barlow text-xs uppercase tracking-[0.18em] text-mist-700">Same all-inclusive package rates</p>
+          <h2 id="pricing-heading" class="mt-3 font-gelasio text-3xl text-gray-900">Photographic safari rates</h2>
+          <p class="mt-4 leading-relaxed text-stone-700">The birding or photography focus changes how we explore Kruger, not the package rate. These are the same per-person daily rates as our all-inclusive safaris.</p>
+        </div>
+        <div class="mt-8 grid gap-5 md:grid-cols-3">
+          <article class="relative isolate flex flex-col overflow-hidden rounded-lg border border-stone-300/70 shadow-sm bg-[#FFFCFA]">
+            <span class="pointer-events-none absolute inset-1.5 z-0 rounded-md border border-stone-300/70" aria-hidden="true"></span>
+            <div class="relative z-10 flex flex-1 flex-col px-6 py-8 text-center">
+
+              <p class="font-barlow text-xs tracking-widest text-stone-500 uppercase">2 guests</p>
+              <p class="mt-6 font-gelasio text-4xl leading-none text-gray-900">R6,400</p>
+              <p class="mt-2 text-sm text-stone-500">per person / day</p>
+            </div>
+          </article>
+          <article class="relative isolate flex flex-col overflow-hidden rounded-lg border border-stone-300/70 shadow-sm bg-[#FFFCFA]">
+            <span class="pointer-events-none absolute inset-1.5 z-0 rounded-md border border-stone-300/70" aria-hidden="true"></span>
+            <div class="relative z-10 flex flex-1 flex-col px-6 py-8 text-center">
+
+              <p class="font-barlow text-xs tracking-widest text-stone-500 uppercase">3 to 4 guests</p>
+              <p class="mt-6 font-gelasio text-4xl leading-none text-gray-900">R5,500</p>
+              <p class="mt-2 text-sm text-stone-500">per person / day</p>
+            </div>
+          </article>
+          <article class="relative isolate flex flex-col overflow-hidden rounded-lg border border-amber-700/40 shadow-md bg-[#FFFCFA]">
+            <span class="pointer-events-none absolute inset-1.5 z-0 rounded-md border border-amber-700/30" aria-hidden="true"></span>
+            <div class="relative z-10 flex flex-1 flex-col px-6 py-8 text-center">
+              <p class="mx-auto mb-3 inline-flex rounded-full bg-amber-100 px-3 py-1 font-barlow text-xs font-medium tracking-widest text-amber-900 uppercase">Best rate</p>
+              <p class="font-barlow text-xs tracking-widest text-stone-500 uppercase">5 to 6 guests</p>
+              <p class="mt-6 font-gelasio text-4xl leading-none text-gray-900">R4,900</p>
+              <p class="mt-2 text-sm text-stone-500">per person / day</p>
+            </div>
+          </article>
+        </div>
+        <p class="mt-5 text-center text-sm text-stone-600">Rates are per person per day. For package lengths, inclusions and full totals, see the <a href="/kruger-national-park/safari-all-inclusive-packages/#pricing" class="underline underline-offset-[3px] decoration-1 decoration-amber-500 hover:decoration-2">all-inclusive package details</a>.</p>
+        <div class="mt-7 text-center"><a href="/contact/" class="inline-flex items-center justify-center rounded-md bg-gray-900 px-8 py-3.5 font-barlow text-xs font-medium tracking-widest text-white uppercase transition-colors hover:bg-stone-700">Ask about dates</a></div>
       </section>
       <!-- INTRO SECTION -->
       <section class="max-w-3xl mx-auto py-12 md:py-32 px-4">
@@ -396,10 +393,10 @@
           <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mt-16">
             <!-- Primary Link: Deeply emphasizes your most important tier -->
             <a
-              href="/kruger-national-park/private-safari/"
+              href="/kruger-national-park/safari-all-inclusive-packages/"
               class="w-full sm:w-auto px-8 py-4 bg-neutral-900 text-white font-medium rounded shadow-md hover:bg-neutral-800 transition duration-200 text-center"
             >
-              Explore Private Safari
+              Explore All-Inclusive Packages
             </a>
 
             <!-- Secondary Link: Provides the flexible alternative naturally -->

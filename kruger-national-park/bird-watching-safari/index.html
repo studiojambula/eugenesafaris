@@ -9,7 +9,7 @@
     <title>Birding Safaris & Tours in Kruger National Park</title>
     <meta
       name="description"
-      content="Birding tours in Kruger National Park. Flexible safari packages with expert guides, custom itineraries, and full control over your experience."
+      content="Join Eugene for a private birdwatching safari in Kruger National Park, with time to look for the park’s varied birdlife and other wildlife."
     />
     <link
       rel="preload"
@@ -35,37 +35,31 @@
     <link rel="apple-touch-icon" href="/images/logo/paw-print-lion.png" type="image/png" />
 
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "item": {
-              "@id": "https://eugenesafaris.com/",
-              "name": "Home"
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "item": {
-              "@id": "https://eugenesafaris.com/kruger-national-park/",
-              "name": "Kruger Park"
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "item": {
-              "@id": "https://eugenesafaris.com/kruger-national-park/bird-watching-safari/",
-              "name": "Birding Safaris"
-            }
-          }
-        ]
-      }
-    </script>
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "HOME",
+      "item": "https://eugenesafaris.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "KRUGER NATIONAL PARK",
+      "item": "https://eugenesafaris.com/kruger-national-park/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "BIRDWATCHING SAFARIS",
+      "item": "https://eugenesafaris.com/kruger-national-park/bird-watching-safari/"
+    }
+  ]
+}
+</script>
   </head>
   <body class="antialiased">
 <!--NAVBAR -->
@@ -312,10 +306,9 @@
 </aside>
 <main>
       <section
-        class="relative isolate flex min-h-112.5 h-[65vh] max-h-212.5 flex-col overflow-hidden"
+        class="relative isolate flex min-h-136 flex-col overflow-hidden sm:h-[70vh] sm:max-h-212"
         aria-labelledby="page-title"
       >
-        <!-- Background image -->
         <picture class="absolute inset-0 -z-20">
           <img
             src="/images/bird-watching-tours/southern-ground-hornbill.webp"
@@ -327,79 +320,80 @@
             loading="eager"
           />
         </picture>
-
-        <!-- Dark overlay -->
-        <div class="absolute inset-0 -z-10 bg-black/20"></div>
-
-        <!-- Breadcrumb navigation -->
-        <div class="mx-auto w-full max-w-7xl px-5 pt-18 lg:pt-24 lg:px-3 font-barlow">
-          <nav aria-label="Breadcrumb">
-            <ol class="flex flex-wrap items-center justify-center font-normal text-white lg:justify-start lg:text-md">
+        <div class="absolute inset-0 -z-10 bg-linear-to-b from-black/55 via-black/35 to-black/55"></div>
+        <div class="mx-auto w-full max-w-7xl px-5 pt-24 font-barlow lg:px-10 lg:pt-28">
+          <nav aria-label="Breadcrumb" class="font-barlow">
+            <ol class="flex flex-wrap items-center justify-center text-sm font-normal text-white lg:justify-start">
               <li class="flex items-center">
-                <a href="/" class="transition-colors hover:text-mist-300"> HOME </a>
-                <span class="mx-2 text-white/50">/</span>
+                <a href="/" class="transition-colors hover:text-white/70">HOME</a>
+                <span class="mx-2 text-white/50" aria-hidden="true">/</span>
               </li>
-
               <li class="flex items-center">
-                <a href="/kruger-national-park/" class="transition-colors hover:text-mist-300">
-                  KRUGER NATIONAL PARK
-                </a>
-                <span class="mx-2 text-white/50">/</span>
+                <a href="/kruger-national-park/" class="transition-colors hover:text-white/70">KRUGER NATIONAL PARK</a>
+                <span class="mx-2 text-white/50" aria-hidden="true">/</span>
               </li>
-
-              <li class="text-white underline underline-offset-2" aria-current="page">BIRDING SAFARIS</li>
+              <li class="underline underline-offset-2" aria-current="page">BIRDWATCHING SAFARIS</li>
             </ol>
           </nav>
         </div>
-      </section>
-      <!-- HERO SECTION -->
-      <section class="mx-auto max-w-4xl px-6 py-8 text-center">
-        <div class="text-center">
-          <p
-            class="font-gelasio mb-4 flex items-center justify-center gap-4 text-xs font-medium uppercase tracking-[0.2em] text-gray-700"
-          >
-            <span class="h-px w-2 bg-gray-400"></span>
-            Safaris
-            <span class="h-px w-2 bg-gray-400"></span>
-          </p>
-
-          <h1 class="mb-6 text-2xl font-gelasio text-gray-900 md:text-4xl">
-            <span class="font-cinzel font-medium text-lg md:text-2xl">Kruger National Park </span> <br />
-            birdwatching safaris
+        <div class="mx-auto flex w-full max-w-3xl flex-1 flex-col items-center justify-center px-5 pt-6 pb-24 text-center sm:pb-40">
+          <h1 id="page-title" class="font-gelasio text-[2rem] leading-tight text-balance text-white text-shadow-soft sm:text-5xl">
+            <span class="mb-3 block font-cinzel text-xl font-medium tracking-wide sm:text-2xl">All-inclusive birdwatching</span>
+            <span class="block md:inline">Birdwatching safaris in Kruger National Park</span>
           </h1>
-
-          <p class="mx-auto max-w-3xl leading-relaxed">
-            Whether you're an experienced birder with a growing life list or simply curious about the incredible
-            diversity of African birdlife, our <strong>Kruger National Park birding safaris</strong> offer a unique way
-            to experience one of South Africa's most iconic wildlife destinations. With more than 500 recorded species,
-            Kruger National Park provides exceptional birdwatching opportunities throughout the year, from the riverine
-            forests of Pafuri to the open savannas of Satara and the woodlands surrounding Lower Sabie.
-          </p>
-          <p>
-            Every safari is
-            <a
-              href="/"
-              class="underline hover:underline underline-offset-[3px] decoration-1 decoration-amber-500 hover:decoration-2"
-              >privately guided</a
-            >
-            and tailored to your interests, allowing us to spend more time with the species that matter most to you. As
-            part of our
-            <a
-              href="/kruger-national-park/private-safari/"
-              class="underline hover:underline underline-offset-[3px] decoration-1 decoration-amber-500 hover:decoration-2"
-              >Private Kruger safaris</a
-            >, accommodation, conservation fees, and guiding are all included, so you can focus on enjoying an
-            unforgettable birding experience in one of Africa's premier national parks.
-          </p>
+          <p class="mt-5 max-w-xl text-pretty text-base leading-relaxed text-white/90 sm:text-lg">A private, multi-day safari inside Kruger, with birdlife as the focus. Stay in SANParks bungalows inside the park, with full-day or split-day guided game drives, restaurant meals including lunch and dinner, and daily conservation fees included.</p>
+          <div class="mt-7 flex w-full max-w-sm flex-col gap-3 sm:w-auto sm:max-w-none sm:flex-row">
+            <a href="#pricing" class="inline-flex items-center justify-center rounded-md bg-white px-7 py-3.5 font-barlow text-xs font-medium tracking-widest text-gray-900 uppercase transition-colors hover:bg-stone-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">View package rates</a>
+            <a href="/contact/" class="inline-flex items-center justify-center rounded-md border border-white/70 px-7 py-3.5 font-barlow text-xs font-medium tracking-widest text-white uppercase transition-colors hover:bg-white/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Enquire with Eugene</a>
+          </div>
+          <p class="mt-6 text-sm text-white/90">Privately guided by Eugene · Staying inside Kruger National Park</p>
         </div>
+      </section>
+      <section id="pricing" class="mx-auto max-w-6xl px-5 py-12 sm:px-6 md:py-16" aria-labelledby="pricing-heading">
+        <div class="mx-auto max-w-3xl text-center">
+          <p class="font-barlow text-xs uppercase tracking-[0.18em] text-mist-700">Same all-inclusive package rates</p>
+          <h2 id="pricing-heading" class="mt-3 font-gelasio text-3xl text-gray-900">Birdwatching safari rates</h2>
+          <p class="mt-4 leading-relaxed text-stone-700">The birding or photography focus changes how we explore Kruger, not the package rate. These are the same per-person daily rates as our all-inclusive safaris.</p>
+        </div>
+        <div class="mt-8 grid gap-5 md:grid-cols-3">
+          <article class="relative isolate flex flex-col overflow-hidden rounded-lg border border-stone-300/70 shadow-sm bg-[#FFFCFA]">
+            <span class="pointer-events-none absolute inset-1.5 z-0 rounded-md border border-stone-300/70" aria-hidden="true"></span>
+            <div class="relative z-10 flex flex-1 flex-col px-6 py-8 text-center">
+
+              <p class="font-barlow text-xs tracking-widest text-stone-500 uppercase">2 guests</p>
+              <p class="mt-6 font-gelasio text-4xl leading-none text-gray-900">R6,400</p>
+              <p class="mt-2 text-sm text-stone-500">per person / day</p>
+            </div>
+          </article>
+          <article class="relative isolate flex flex-col overflow-hidden rounded-lg border border-stone-300/70 shadow-sm bg-[#FFFCFA]">
+            <span class="pointer-events-none absolute inset-1.5 z-0 rounded-md border border-stone-300/70" aria-hidden="true"></span>
+            <div class="relative z-10 flex flex-1 flex-col px-6 py-8 text-center">
+
+              <p class="font-barlow text-xs tracking-widest text-stone-500 uppercase">3 to 4 guests</p>
+              <p class="mt-6 font-gelasio text-4xl leading-none text-gray-900">R5,500</p>
+              <p class="mt-2 text-sm text-stone-500">per person / day</p>
+            </div>
+          </article>
+          <article class="relative isolate flex flex-col overflow-hidden rounded-lg border border-amber-700/40 shadow-md bg-[#FFFCFA]">
+            <span class="pointer-events-none absolute inset-1.5 z-0 rounded-md border border-amber-700/30" aria-hidden="true"></span>
+            <div class="relative z-10 flex flex-1 flex-col px-6 py-8 text-center">
+              <p class="mx-auto mb-3 inline-flex rounded-full bg-amber-100 px-3 py-1 font-barlow text-xs font-medium tracking-widest text-amber-900 uppercase">Best rate</p>
+              <p class="font-barlow text-xs tracking-widest text-stone-500 uppercase">5 to 6 guests</p>
+              <p class="mt-6 font-gelasio text-4xl leading-none text-gray-900">R4,900</p>
+              <p class="mt-2 text-sm text-stone-500">per person / day</p>
+            </div>
+          </article>
+        </div>
+        <p class="mt-5 text-center text-sm text-stone-600">Rates are per person per day. For package lengths, inclusions and full totals, see the <a href="/kruger-national-park/safari-all-inclusive-packages/#pricing" class="underline underline-offset-[3px] decoration-1 decoration-amber-500 hover:decoration-2">all-inclusive package details</a>.</p>
+        <div class="mt-7 text-center"><a href="/contact/" class="inline-flex items-center justify-center rounded-md bg-gray-900 px-8 py-3.5 font-barlow text-xs font-medium tracking-widest text-white uppercase transition-colors hover:bg-stone-700">Ask about dates</a></div>
       </section>
 
       <section>
         <div class="container mx-auto max-w-3xl px-4">
           <div class="text-center">
-            <h1 class="font-bold text-3xl md:text-3xl leading-tight py-8">
+            <h2 class="font-bold text-3xl md:text-3xl leading-tight py-8">
               Why Choose a Kruger National Park Birding Safari?
-            </h1>
+            </h2>
             <p class="text-md text-center">
               A Kruger National Park birding safari offers an entirely different experience to a traditional game drive.
               While many visitors focus solely on the Big Five, birders quickly discover that Kruger is one of Africa's

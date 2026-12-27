@@ -36,25 +36,25 @@
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <!-- Structured data: breadcrumbs -->
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://eugenesafaris.com/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Kruger National Park",
-            "item": "https://eugenesafaris.com/kruger-national-park/"
-          }
-        ]
-      }
-    </script>
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "HOME",
+      "item": "https://eugenesafaris.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "KRUGER NATIONAL PARK",
+      "item": "https://eugenesafaris.com/kruger-national-park/"
+    }
+  ]
+}
+</script>
     <style>
       .experience-wrap {
         --w: min(72vw, 24rem); /* card width */
@@ -366,16 +366,15 @@
 <main>
       <!-- Breadcrumb navigation -->
       <div class="mx-auto w-full max-w-7xl px-5 lg:px-3 font-barlow">
-        <nav aria-label="Breadcrumb">
-          <ol class="flex flex-wrap items-center justify-center font-normal text-black lg:justify-start lg:text-md">
-            <li class="flex items-center">
-              <a href="/" class="transition-colors hover:text-mist-700"> HOME </a>
-              <span class="mx-2 text-black">/</span>
-            </li>
-
-            <li class="text-black underline underline-offset-2" aria-current="page">KRUGER NATIONAL PARK</li>
-          </ol>
-        </nav>
+        <nav aria-label="Breadcrumb" class="font-barlow">
+            <ol class="flex flex-wrap items-center justify-center text-sm font-normal text-black lg:justify-start">
+              <li class="flex items-center">
+                <a href="/" class="transition-colors hover:text-mist-700">HOME</a>
+                <span class="mx-2 text-black/50" aria-hidden="true">/</span>
+              </li>
+              <li class="underline underline-offset-2" aria-current="page">KRUGER NATIONAL PARK</li>
+            </ol>
+          </nav>
       </div>
       <!-- End of Breadcrumb Navigation start of Main Content -->
       <section class="mx-auto max-w-4xl px-6 py-8 text-center">

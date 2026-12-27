@@ -14,9 +14,9 @@
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 
     <!-- Icons -->
-    <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/images/logo/paw-print-lion.png" type="image/png" />
-    <link rel="apple-touch-icon" href="/images/logo/apple-touch-icon-180.png" />
+    <link rel="icon" href="/images/logo/paw-print-lion.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/images/logo/paw-print-lion.png" />
 
     <!-- Preload fonts used above the fold -->
     <link
@@ -26,19 +26,28 @@
       type="font/woff2"
       crossorigin
     />
-    <link rel="preload" href="/fonts/crimson/CrimsonText-Regular.woff2" as="font" type="font/woff2" crossorigin />
 
     <!-- Structured data: breadcrumbs -->
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://eugenesafaris.com/" },
-          { "@type": "ListItem", "position": 2, "name": "About", "item": "https://eugenesafaris.com/about/" }
-        ]
-      }
-    </script>
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "HOME",
+      "item": "https://eugenesafaris.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "ABOUT",
+      "item": "https://eugenesafaris.com/about/"
+    }
+  ]
+}
+</script>
   </head>
   <body class="antialiased">
 <!--NAVBAR -->
@@ -286,16 +295,15 @@
 <main>
       <!-- Breadcrumb navigation -->
       <div class="mx-auto w-full max-w-7xl px-5 lg:px-3 font-barlow">
-        <nav aria-label="Breadcrumb">
-          <ol class="flex flex-wrap items-center justify-center font-normal text-black lg:justify-start lg:text-md">
-            <li class="flex items-center">
-              <a href="/" class="transition-colors hover:text-mist-700"> HOME </a>
-              <span class="mx-2 text-black">/</span>
-            </li>
-
-            <li class="text-black underline underline-offset-2" aria-current="page">ABOUT</li>
-          </ol>
-        </nav>
+        <nav aria-label="Breadcrumb" class="font-barlow">
+            <ol class="flex flex-wrap items-center justify-center text-sm font-normal text-black lg:justify-start">
+              <li class="flex items-center">
+                <a href="/" class="transition-colors hover:text-mist-700">HOME</a>
+                <span class="mx-2 text-black/50" aria-hidden="true">/</span>
+              </li>
+              <li class="underline underline-offset-2" aria-current="page">ABOUT</li>
+            </ol>
+          </nav>
       </div>
 
       <!-- End of Breadcrumb Navigation start of Main Content -->
@@ -360,7 +368,7 @@
             <div class="relative overflow-hidden">
               <img
                 src="/images/about/lioness-crossing-road-on-watergat-road-kruger-national-park.webp"
-                alt=""
+                alt="A lioness crosses a road in Kruger National Park."
                 class="w-full h-full object-cover"
                 loading="lazy"
               />
@@ -369,7 +377,7 @@
             <div class="relative overflow-hidden">
               <img
                 src="/images/about/eugene-driving-and-searching-for-animals.webp"
-                alt=""
+                alt="Eugene drives and looks for wildlife in Kruger National Park."
                 class="w-full h-full object-cover"
                 loading="lazy"
               />
@@ -393,7 +401,7 @@
             <div class="relative overflow-hidden">
               <img
                 src="/images/about/rhino-about-to-cross-the-tarred-road-in-kruger-park.webp"
-                alt=""
+                alt="A rhinoceros is about to cross a tarred road in Kruger National Park."
                 class="w-full h-full object-cover"
                 loading="lazy"
               />
@@ -402,7 +410,7 @@
             <div class="relative overflow-hidden">
               <img
                 src="/images/about/rhino-sighting-with-lucky-charm-in-kruger-national-park.webp"
-                alt=""
+                alt="A rhinoceros appears beside a safari vehicle in Kruger National Park."
                 class="w-full h-full object-cover"
                 loading="lazy"
               />
@@ -464,7 +472,7 @@
             <div class="relative aspect-2/3 overflow-hidden">
               <img
                 src="/images/about/rhino-about-to-drink-some-water.webp"
-                alt=""
+                alt="A rhinoceros is about to drink from a waterhole in Kruger National Park."
                 class="w-full h-full object-cover"
                 loading="lazy"
               />
@@ -473,7 +481,7 @@
             <div class="relative aspect-2/3 overflow-hidden">
               <img
                 src="/images/about/leopard-walking-down-the-road-in-kruger.webp"
-                alt=""
+                alt="A leopard walks along a road in Kruger National Park."
                 class="w-full h-full object-cover"
                 loading="lazy"
               />
@@ -482,7 +490,7 @@
             <div class="relative aspect-2/3 overflow-hidden">
               <img
                 src="/images/about/giant-kingfisher-sitting-on-bridge-waiting-for-a-snack.webp"
-                alt=""
+                alt="A giant kingfisher waits on a bridge in Kruger National Park."
                 class="w-full h-full object-cover"
                 loading="lazy"
               />

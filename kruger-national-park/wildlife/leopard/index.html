@@ -23,43 +23,37 @@
     <link rel="apple-touch-icon" href="/src/assets/images/logo/paw-print-lion.png" type="image/png" />
 
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "item": {
-              "@id": "https://eugenesafaris.com/",
-              "name": "Home"
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Kruger National Park",
-            "item": "https://eugenesafaris.com/kruger-national-park/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "item": {
-              "@id": "https://eugenesafaris.com/kruger-national-park/wildlife/",
-              "name": "Wildlife"
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 4,
-            "item": {
-              "@id": "https://eugenesafaris.com/kruger-national-park/wildlife/leopard/",
-              "name": "Leopard"
-            }
-          }
-        ]
-      }
-    </script>
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "HOME",
+      "item": "https://eugenesafaris.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "KRUGER NATIONAL PARK",
+      "item": "https://eugenesafaris.com/kruger-national-park/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "WILDLIFE",
+      "item": "https://eugenesafaris.com/kruger-national-park/wildlife/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "LEOPARD",
+      "item": "https://eugenesafaris.com/kruger-national-park/wildlife/leopard/"
+    }
+  ]
+}
+</script>
 
     <script type="application/ld+json">
       {
@@ -378,26 +372,23 @@
   </div>
 </aside>
 <main>
-      <nav aria-label="Breadcrumb" class="breadcrumb-link max-w-7xl mx-auto px-5 lg:px-3 mt-4 mb-6">
-        <ol class="flex items-center text-[0.65rem] lg:text-xs text-gray-700">
-          <li class="flex items-center">
-            <a href="/" class="hover:underline">Home</a>
-            <span class="mx-2">/</span>
-          </li>
-
-          <li class="flex items-center">
-            <a href="/kruger-national-park/" class="hover:underline"> Kruger </a>
-            <span class="mx-2">/</span>
-          </li>
-
-          <li class="flex items-center">
-            <a href="/kruger-national-park/wildlife/" class="hover:underline"> Wildlife </a>
-            <span class="mx-2">/</span>
-          </li>
-
-          <li class="flex items-center text-gray-500" aria-current="page">Leopard</li>
-        </ol>
-      </nav>
+      <nav aria-label="Breadcrumb" class="breadcrumb-link max-w-7xl mx-auto px-5 lg:px-3 mt-4 mb-6 font-barlow">
+            <ol class="flex flex-wrap items-center justify-center text-sm font-normal text-black lg:justify-start">
+              <li class="flex items-center">
+                <a href="/" class="transition-colors hover:text-mist-700">HOME</a>
+                <span class="mx-2 text-black/50" aria-hidden="true">/</span>
+              </li>
+              <li class="flex items-center">
+                <a href="/kruger-national-park/" class="transition-colors hover:text-mist-700">KRUGER NATIONAL PARK</a>
+                <span class="mx-2 text-black/50" aria-hidden="true">/</span>
+              </li>
+              <li class="flex items-center">
+                <a href="/kruger-national-park/wildlife/" class="transition-colors hover:text-mist-700">WILDLIFE</a>
+                <span class="mx-2 text-black/50" aria-hidden="true">/</span>
+              </li>
+              <li class="underline underline-offset-2" aria-current="page">LEOPARD</li>
+            </ol>
+          </nav>
       <section class="px-4">
         <div class="max-w-md mx-auto">
           <figure class="overflow-hidden aspect-4/3">
@@ -859,7 +850,7 @@
               All-Inclusive Packages
             </a>
             <a
-              href="/kruger-photographic-safari/"
+              href="/kruger-national-park/photographic-safari/"
               class="inline-block px-6 py-3 border border-amber-500 text-amber-600 hover:bg-amber-50 transition-colors rounded-sm font-medium"
             >
               Photographic Safaris
